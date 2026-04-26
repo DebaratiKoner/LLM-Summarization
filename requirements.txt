@@ -1,0 +1,13 @@
+flask
+google-generativeai
+python-dotenv
+joblib
+youtube-transcript-api>=1.2.0,<2.0
+Pillow
+SpeechRecognition
+gTTS
+PyPDF2
+python-docx
+moviepy
+soundfile
+graphviz
